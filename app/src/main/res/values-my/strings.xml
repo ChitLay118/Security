@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Security</string>
+    <string name="brand_name">Security</string>
+    <string name="app_tagline">စက်ပစ္စည်း ထိန်းသိမ်းရေးနှင့် သိုလှောင်မှု စီမံခန့်ခွဲရေး</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ပင်မ</string>
+    <string name="nav_cleaner">သန့်ရှင်းရေး</string>
+    <string name="nav_apps">အက်ပ်များ</string>
+    <string name="nav_tools">ကိရိယာများ</string>
+    <string name="nav_settings">ဆက်တင်</string>
+    <string name="action_back">နောက်သို့</string>
+    <string name="action_close">ပိတ်ရန်</string>
+    <string name="action_cancel">မလုပ်တော့ပါ</string>
+    <string name="action_confirm">အတည်ပြုရန်</string>
+    <string name="action_refresh">ပြန်လည်စစ်ဆေး</string>
+    <string name="action_delete">ဖျက်ရန်</string>
+    <string name="action_open">ဖွင့်ရန်</string>
+    <string name="action_share">မျှဝေရန်</string>
+    <string name="action_preview">ကြည့်ရှုရန်</string>
+    <string name="action_select_all">အားလုံးရွေး</string>
+    <string name="action_clear_selection">ပြန်ဖြုတ်</string>
+    <string name="action_grant">ခွင့်ပြုရန်</string>
+    <string name="action_open_settings">ဆက်တင်ဖွင့်ရန်</string>
+    <string name="action_add_folder">ဖိုဒါထည့်ရန် (SAF)</string>
+    <string name="action_pick_media">မီဒီယာရွေးရန်</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_device_status">စက်ပစ္စည်း အခြေအနေ</string>
+    <string name="dashboard_storage">သိုလှောင်မှု</string>
+    <string name="dashboard_ram">RAM မမ်မိုရီ</string>
+    <string name="dashboard_battery">ဘက်ထရီ</string>
+    <string name="dashboard_thermal">အပူချိန်</string>
+    <string name="dashboard_scan_now">စမတ်စကင်</string>
+    <string name="dashboard_scanning">စစ်ဆေးနေသည်…</string>
+    <string name="dashboard_scan_done">စစ်ဆေးပြီးစီး</string>
+    <string name="dashboard_scan_cancelled">ရပ်ဆိုင်းလိုက်သည်</string>
+    <string name="dashboard_scan_error">စစ်ဆေးမှု အမှား</string>
+    <string name="dashboard_tap_to_scan">အဆင့် ၁၀ ဆင့်ပါ စက်ပစ္စည်းစစ်ဆေးမှု စတင်ရန် နှိပ်ပါ</string>
+    <string name="dashboard_last_scan">နောက်ဆုံး စစ်ဆေးမှု ရလဒ်</string>
+    <string name="dashboard_no_scan_yet">စစ်ဆေးမှု မပြုလုပ်ရသေးပါ။ သိုလှောင်မှု၊ အမှိုက်ဖိုင်၊ ဖိုင်ကြီးများနှင့် ကိုယ်ရေးလုံခြုံမှုကို စစ်ဆေးရန် စမတ်စကင်ကို နှိပ်ပါ။</string>
+    <string name="dashboard_junk_detected">တွေ့ရှိသော အမှိုက်ဖိုင်</string>
+    <string name="dashboard_large_files">ဖိုင်ကြီးများ</string>
+    <string name="dashboard_duplicates">တူညီဖိုင်များ</string>
+    <string name="dashboard_apps_review">စစ်ဆေးပြီး အက်ပ်</string>
+    <string name="dashboard_quick_tools">အမြန်သုံး ကိရိယာများ</string>
+    <string name="dashboard_view_full_report">အသေးစိတ် ကြည့်ရန်</string>
+    <string name="dashboard_scan_history">မှတ်တမ်း</string>
+    <string name="home_status_good">အားလုံး ကောင်းမွန်နေပါသည်</string>
+    <string name="home_status_attention">စစ်ဆေးသန့်ရှင်းရန် အကြံပြုသည်</string>
+    <string name="home_status_scan_done">စစ်ဆေးပြုပြင်ပြီးပါပြီ</string>
+    <string name="home_optimise">အကောင်းဆုံးလုပ်</string>
+    <string name="home_stop">ရပ်မည်</string>
+    <string name="home_cleaner_desc">သိုလှောင်မှု %1$s သုံးထား</string>
+    <string name="home_security_scan">လုံခြုံရေး စစ်ဆေး</string>
+    <string name="home_security_desc">အက်ပ်နှင့် ခွင့်ပြုချက်စစ်</string>
+    <string name="home_battery_desc_loading">ဘက်ထရီ စစ်ဆေးနေ…</string>
+    <string name="home_boost_speed">မြန်နှုန်းမြှင့်တင်</string>
+    <string name="home_boost_desc">%1$s လွတ်နေ</string>
+    <string name="home_manage_apps">အက်ပ် စီမံရန်</string>
+    <string name="home_manage_apps_desc">အက်ပ် %1$d ခု</string>
+    <string name="home_manage_apps_desc_loading">ထည့်သွင်းအက်ပ်များ စစ်ရန်</string>
+    <string name="home_deep_clean">အတွင်းကျကျ ရှင်းလင်း</string>
+    <string name="home_deep_clean_desc">%1$s / %2$s သုံးထား</string>
+    <string name="home_common_features">အသုံးများသော ကိရိယာများ</string>
+    <string name="storage_occupied_label">သုံးစွဲထားသော သိုလှောင်မှု</string>
+    <string name="storage_available_label">%1$s လွတ်နေ</string>
+    <string name="storage_occupied_dot">သုံးစွဲပြီး</string>
+    <string name="storage_freeable_dot">လွတ်နေ</string>
+    <string name="ram_orb_unit_label">လွတ်နေသော RAM</string>
+    <string name="privacy_orb_subtitle">စစ်ဆေးပြီး အက်ပ်များ</string>
+    <string name="cleaner_orb_subtitle">ရှင်းလင်းနိုင်သည့်ပမာဏ</string>
+
+    <!-- Quick Tools Labels -->
+    <string name="tool_cleaner">သန့်ရှင်းရေး</string>
+    <string name="tool_storage">သိုလှောင်မှု</string>
+    <string name="tool_apps">အက်ပ်များ</string>
+    <string name="tool_battery">ဘက်ထရီ</string>
+    <string name="tool_cooler">အပူချိန်</string>
+    <string name="tool_files">ဖိုင်စီမံခန့်ခွဲမှု</string>
+    <string name="tool_privacy">လုံခြုံရေးစစ်ဆေး</string>
+    <string name="tool_network">ကွန်ရက်</string>
+    <string name="tool_duplicates">တူညီဖိုင်ရှာ</string>
+    <string name="tool_large_files">ဖိုင်ကြီးရှာ</string>
+    <string name="tool_photos">ဓာတ်ပုံသန့်ရှင်း</string>
+    <string name="tool_videos">ဗီဒီယိုသန့်ရှင်း</string>
+    <string name="tool_messenger">မက်ဆေ့ဂျ်မီဒီယာ</string>
+    <string name="tool_ram">RAM စောင့်ကြည့်</string>
+    <string name="tool_device_info">စက်အချက်အလက်</string>
+    <string name="tool_app_usage">အက်ပ်အသုံးပြုမှု</string>
+
+    <!-- Smart Scan -->
+    <string name="scan_title">စမတ်စကင်</string>
+    <string name="scan_preparing">စကင်စနစ် ပြင်ဆင်နေသည်…</string>
+    <string name="scan_pause">ခေတ္တရပ်</string>
+    <string name="scan_resume">ဆက်လက်စစ်</string>
+    <string name="scan_summary_title">စစ်ဆေးမှု အကျဉ်းချုပ်</string>
+    <string name="scan_duration">ကြာချိန်</string>
+    <string name="scan_items_detected">တွေ့ရှိသည့် အရေအတွက်</string>
+    <string name="scan_reclaimable">ပြန်လည်ရယူနိုင်မည့် နေရာ</string>
+    <string name="scan_review_categories">ကဏ္ဍအလိုက် စစ်ဆေးရန်</string>
+    <string name="scan_safety_note">Security သည် ကိုယ်ပိုင်ဓာတ်ပုံ၊ ဗီဒီယို၊ စာရွက်စာတမ်းနှင့် အက်ပ်ဒေတာများကို အလိုအလျောက် မဖျက်ပါ။ ကိုယ်တိုင်စစ်ဆေးပြီးမှ ဖျက်ပါ။</string>
+    <string name="scan_run_again">ထပ်မံစစ်ဆေးရန်</string>
+    <string name="stage_device_info">၁။ စက်ပစ္စည်း အချက်အလက် စစ်ဆေးခြင်း</string>
+    <string name="stage_storage_overview">၂။ သိုလှောင်မှု အခြေအနေ စစ်ဆေးခြင်း</string>
+    <string name="stage_junk_scan">၃။ ဝင်ရောက်နိုင်သော အမှိုက်ဖိုင် စစ်ဆေးခြင်း</string>
+    <string name="stage_large_files">၄။ ဖိုင်ကြီးများ စစ်ဆေးခြင်း</string>
+    <string name="stage_duplicates">၅။ တူညီဖိုင်များ စစ်ဆေးခြင်း</string>
+    <string name="stage_apps">၆။ ထည့်သွင်းထားသော အက်ပ်များ စစ်ဆေးခြင်း</string>
+    <string name="stage_battery">၇။ ဘက်ထရီ အခြေအနေ စစ်ဆေးခြင်း</string>
+    <string name="stage_thermal">၈။ အပူချိန် အခြေအနေ စစ်ဆေးခြင်း</string>
+    <string name="stage_privacy">၉။ ခွင့်ပြုချက်နှင့် လုံခြုံရေး စစ်ဆေးခြင်း</string>
+    <string name="stage_summary">၁၀။ စစ်ဆေးမှု အကျဉ်းချုပ်</string>
+    <string name="stage_pending">စောင့်ဆိုင်းနေ</string>
+    <string name="stage_running">စစ်ဆေးနေ</string>
+    <string name="stage_completed">ပြီးစီး</string>
+    <string name="stage_skipped">ကန့်သတ်ချက်ရှိ</string>
+    <string name="stage_failed">မအောင်မြင်</string>
+
+    <!-- Cleaner Hub & Junk Cleaner -->
+    <string name="cleaner_hub_title">သန့်ရှင်းရေး ကိရိယာများ</string>
+    <string name="cleaner_hub_subtitle">သင်၏ ထိန်းချုပ်မှုဖြင့် သိုလှောင်မှုကို ဘေးကင်းစွာ စစ်ဆေးပါ</string>
+    <string name="cleaner_junk_title">အမှိုက်ဖိုင် သန့်ရှင်းရေး</string>
+    <string name="cleaner_junk_desc">ယာယီဖိုင်များ၊ ဗလာဖိုဒါများ၊ APK နှင့် thumbnail များ</string>
+    <string name="cleaner_dup_desc">SHA-256 ဖြင့် တိကျစွာ တူညီဖိုင် ရှာဖွေခြင်း</string>
+    <string name="cleaner_large_desc">နေရာယူသော ဗီဒီယိုနှင့် ဖိုင်ကြီးများ ရှာဖွေခြင်း</string>
+    <string name="cleaner_photo_desc">Screenshot၊ ဖိုင်ကြီးနှင့် ပုံစံတူ ဓာတ်ပုံများ</string>
+    <string name="cleaner_video_desc">ဖိုင်ကြီး ဗီဒီယိုများနှင့် တူညီသော ဗီဒီယိုများ</string>
+    <string name="cleaner_messenger_desc">WhatsApp၊ Telegram နှင့် Messenger ဖိုဒါများ</string>
+    <string name="cleaner_cat_app_cache">အက်ပ် Cache နှင့် ယာယီဖိုင်</string>
+    <string name="cleaner_cat_temp_files">ယာယီနှင့် Log ဖိုင်များ</string>
+    <string name="cleaner_cat_empty_folders">ဗလာဖိုဒါများ</string>
+    <string name="cleaner_cat_apk_files">APK ထည့်သွင်းဖိုင်များ</string>
+    <string name="cleaner_cat_thumbnails">Thumbnail ဖိုင်များ</string>
+    <string name="cleaner_cat_downloads">Downloads စစ်ဆေးရန်</string>
+    <string name="cleaner_cat_saf_folders">ရွေးချယ်ထားသော ဖိုဒါများ</string>
+    <string name="cleaner_clean_selected">ရွေးချယ်မှု ဖျက်ရန် (%1$d)</string>
+    <string name="cleaner_confirm_title">ဖျက်ရန် အတည်ပြုပါ</string>
+    <string name="cleaner_confirm_body">ရွေးချယ်ထားသော ဖိုင် %1$d ခု (စုစုပေါင်း %2$s) ကို ဖျက်တော့မည်။ ကိုယ်ပိုင်မီဒီယာနှင့် အက်ပ်ဒေတာများကို အလိုအလျောက် မဖျက်ပါ။</string>
+    <string name="cleaner_result_title">သန့်ရှင်းရေး ရလဒ်</string>
+    <string name="cleaner_result_deleted">ဖျက်ပြီးဖိုင်: %1$d ခု</string>
+    <string name="cleaner_result_bytes">လွတ်သွားသောနေရာ: %1$s</string>
+    <string name="cleaner_result_failed">မအောင်မြင်: %1$d ခု</string>
+    <string name="cleaner_result_skipped">ကျော်သွား: %1$d ခု</string>
+    <string name="cleaner_android_limitation">Android Scoped Storage စည်းမျဉ်းကြောင့် အခြားအက်ပ်၏ private cache ကို တိုက်ရိုက်မဖျက်နိုင်ပါ။ စနစ်ဆက်တင် သို့မဟုတ် SAF ဖိုဒါခွင့်ပြုချက်ကို အသုံးပြုပါ။</string>
+
+    <!-- Storage Analyzer -->
+    <string name="storage_title">သိုလှောင်မှု ခွဲခြမ်းစိတ်ဖြာမှု</string>
+    <string name="storage_total">စုစုပေါင်း</string>
+    <string name="storage_used">သုံးစွဲပြီး</string>
+    <string name="storage_free">ကျန်ရှိ</string>
+    <string name="storage_breakdown">ကဏ္ဍအလိုက် ခွဲခြမ်းမှု</string>
+    <string name="storage_cat_apps">အက်ပ်များ</string>
+    <string name="storage_cat_images">ဓာတ်ပုံများ</string>
+    <string name="storage_cat_videos">ဗီဒီယိုများ</string>
+    <string name="storage_cat_audio">အသံဖိုင်များ</string>
+    <string name="storage_cat_docs">စာရွက်စာတမ်း</string>
+    <string name="storage_cat_downloads">ဒေါင်းလုဒ်</string>
+    <string name="storage_cat_apk">APK ဖိုင်များ</string>
+    <string name="storage_cat_other">စနစ်နှင့် အခြား</string>
+    <string name="storage_honest_note">ကဏ္ဍအရွယ်အစားများသည် ခွင့်ပြုထားသော MediaStore/SAF ဖိုင်များနှင့် UsageStats အက်ပ်စာရင်းပေါ် မူတည်ပါသည်။ ကာကွယ်ထားသော OS ဖိုင်များကို စနစ်နှင့် အခြားတွင် ပြသပါသည်။</string>
+    <string name="sort_largest">အကြီးဆုံးမှ</string>
+    <string name="sort_smallest">အသေးဆုံးမှ</string>
+    <string name="sort_newest">အသစ်ဆုံးမှ</string>
+    <string name="sort_oldest">အဟောင်းဆုံးမှ</string>
+    <string name="sort_name">အမည်အလိုက်</string>
+
+    <!-- Duplicate Finder -->
+    <string name="dup_title">တူညီဖိုင် ရှာဖွေစက်</string>
+    <string name="dup_subtitle">အရွယ်အစားနှင့် SHA-256 ဖြင့် တိကျစွာ စစ်ဆေးခြင်း</string>
+    <string name="dup_groups_found">တူညီအုပ်စု %1$d စု တွေ့ရှိ</string>
+    <string name="dup_select_duplicates">မိတ္တူများရွေး (မူရင်းချန်ထား)</string>
+    <string name="dup_original_badge">မူရင်း</string>
+    <string name="dup_duplicate_badge">တူညီဖိုင်</string>
+    <string name="dup_empty">ဝင်ရောက်နိုင်သော နေရာတွင် တူညီဖိုင် မတွေ့ရှိပါ။</string>
+
+    <!-- Large File Finder -->
+    <string name="large_title">ဖိုင်ကြီး ရှာဖွေစက်</string>
+    <string name="large_threshold">အနည်းဆုံး: %1$d MB</string>
+    <string name="large_empty">%1$d MB ထက်ကြီးသော ဖိုင် မတွေ့ရှိပါ။</string>
+
+    <!-- Photo & Video & Messenger Cleaners -->
+    <string name="photo_title">ဓာတ်ပုံ သန့်ရှင်းရေး</string>
+    <string name="photo_tab_all">အားလုံး</string>
+    <string name="photo_tab_large">ဖိုင်ကြီး</string>
+    <string name="photo_tab_duplicates">ထပ်တူတူ</string>
+    <string name="photo_tab_similar">ပုံစံတူ</string>
+    <string name="photo_tab_screenshots">Screenshot</string>
+    <string name="photo_tab_old">အဟောင်း (၆လ+)</string>
+    <string name="photo_similar_note">ပုံစံတူ ဓာတ်ပုံများကို 8×8 perceptual hash ဖြင့် ခွဲခြားထားပြီး တိကျသော SHA-256 ထပ်တူဖိုင်များနှင့် သီးခြားပြသထားပါသည်။</string>
+
+    <string name="video_title">ဗီဒီယို သန့်ရှင်းရေး</string>
+    <string name="video_tab_all">ဗီဒီယိုအားလုံး</string>
+    <string name="video_tab_large">ဗီဒီယိုကြီး</string>
+    <string name="video_tab_duplicates">တူညီဗီဒီယို</string>
+
+    <string name="messenger_title">မက်ဆေ့ဂျ် မီဒီယာ</string>
+    <string name="messenger_limitation">မီဒီယာခွင့်ပြုချက် သို့မဟုတ် SAF ဖိုဒါ ပေး၍ စစ်ဆေးပါ။</string>
+    <string name="messenger_empty_hint">ဖိုင်များစစ်ဆေးရန် ဖိုဒါ (SAF) ထည့်ပါ သို့မဟုတ် မီဒီယာခွင့်ပြုချက်ပေးပါ။</string>
+    <string name="messenger_tab_images">ဓာတ်ပုံ</string>
+    <string name="messenger_tab_videos">ဗီဒီယို</string>
+    <string name="messenger_tab_audio">အသံ</string>
+    <string name="messenger_tab_voice">အသံမက်ဆေ့ဂျ်</string>
+    <string name="messenger_tab_docs">စာရွက်စာတမ်း</string>
+
+    <!-- File Manager -->
+    <string name="files_title">ဖိုင် စီမံခန့်ခွဲမှု</string>
+    <string name="files_search_hint">ဖိုင်ရှာဖွေရန်…</string>
+    <string name="files_categories">ကဏ္ဍများ</string>
+    <string name="files_folders">ခွင့်ပြုဖိုဒါများ</string>
+    <string name="files_recent">မကြာသေးမီ</string>
+    <string name="files_create_folder">ဖိုဒါအသစ်</string>
+    <string name="files_rename">အမည်ပြောင်း</string>
+    <string name="files_copy">ကူးယူရန်</string>
+    <string name="files_move">ရွှေ့ပြောင်းရန်</string>
+    <string name="files_folder_name_hint">ဖိုဒါအမည်</string>
+    <string name="files_no_saf_folders">SAF ဖိုဒါ မရှိသေးပါ။ ဖိုဒါတွင်း ဖန်တီးခြင်း၊ အမည်ပြောင်းခြင်း၊ ကူးယူခြင်းနှင့် ရွှေ့ခြင်းများအတွက် ဖိုဒါထည့်ရန် နှိပ်ပါ။</string>
+
+    <!-- Apps & Usage & Privacy -->
+    <string name="apps_hub_title">အက်ပ်များ</string>
+    <string name="apps_manager_title">အက်ပ် စီမံခန့်ခွဲမှု</string>
+    <string name="apps_manager_desc">အက်ပ်များ စစ်ဆေးရန်၊ ဖွင့်ရန်နှင့် ဖယ်ရှားရန်</string>
+    <string name="apps_filter_all">အားလုံး</string>
+    <string name="apps_filter_user">အသုံးပြုသူ</string>
+    <string name="apps_filter_system">စနစ်</string>
+    <string name="apps_filter_large">ကြီးမား</string>
+    <string name="apps_filter_recent">မကြာသေးမီ</string>
+    <string name="apps_filter_unused">မသုံးဖြစ်</string>
+    <string name="apps_sort_name">အမည်</string>
+    <string name="apps_sort_size">အရွယ်အစား</string>
+    <string name="apps_sort_install">ထည့်သွင်းရက်</string>
+    <string name="apps_sort_update">ပြင်ဆင်ရက်</string>
+    <string name="apps_action_launch">ဖွင့်ရန်</string>
+    <string name="apps_action_info">အက်ပ်အချက်အလက်</string>
+    <string name="apps_action_uninstall">ဖယ်ရှားရန်</string>
+    <string name="apps_action_storage">သိုလှောင်မှု</string>
+    <string name="apps_action_battery">ဘက်ထရီ</string>
+    <string name="apps_action_permissions">ခွင့်ပြုချက်များ</string>
+    <string name="apps_system_badge">စနစ်</string>
+    <string name="apps_user_badge">အသုံးပြုသူ</string>
+    <string name="apps_size_note">အက်ပ်နှင့် cache အရွယ်အစား အပြည့်အစုံအတွက် Usage Access လိုအပ်ပါသည်။ မဟုတ်ပါက APK အရွယ်အစားကို ပြသပါသည်။</string>
+
+    <string name="usage_title">အက်ပ် အသုံးပြုမှု</string>
+    <string name="usage_disabled_msg">အက်ပ်အသုံးပြုမှု စောင့်ကြည့်ခြင်းကို ကိုယ်ရေးလုံခြုံမှု ဆက်တင်တွင် ပိတ်ထားပါသည်။ စက်တွင်း၌သာ ကြည့်ရှုလိုပါက ဖွင့်ပါ။</string>
+    <string name="usage_permission_needed">UsageStatsManager အချက်အလက်ဖတ်ရန် Usage Access ခွင့်ပြုချက် လိုအပ်ပါသည်။</string>
+    <string name="usage_total_screen_time">၇ ရက်အတွင်း စုစုပေါင်းသုံးစွဲမှု</string>
+    <string name="usage_top_apps">အသုံးများသော အက်ပ်များ</string>
+    <string name="usage_unused_apps">အသုံးနည်းသော အက်ပ်များ</string>
+
+    <string name="privacy_title">ကိုယ်ရေးလုံခြုံမှု စစ်ဆေးချက်</string>
+    <string name="privacy_subtitle">ထည့်သွင်းထားသော အက်ပ်များ၏ ခွင့်ပြုချက်များကို စစ်ဆေးခြင်း</string>
+    <string name="privacy_honest_note">ဤကိရိယာသည် Android PackageManager ခွင့်ပြုချက်များကိုသာ စစ်ဆေးပါသည်။ ဗိုင်းရပ်စ်စစ်ဆေးမှု မဟုတ်သလို အက်ပ်များကို မှားယွင်းမစွပ်စွဲပါ။</string>
+    <string name="perm_camera">ကင်မရာ</string>
+    <string name="perm_microphone">မိုက်ခရိုဖုန်း</string>
+    <string name="perm_location">တည်နေရာ</string>
+    <string name="perm_contacts">အဆက်အသွယ်</string>
+    <string name="perm_phone">ဖုန်း</string>
+    <string name="perm_sms">SMS မက်ဆေ့ဂျ်</string>
+    <string name="perm_notifications">အသိပေးချက်</string>
+    <string name="perm_media">ဖိုင်နှင့် မီဒီယာ</string>
+
+    <!-- Tools Hub -->
+    <string name="tools_hub_title">စက်ပစ္စည်း ကိရိယာများ</string>
+    <string name="tools_hub_subtitle">ဟာ့ဒ်ဝဲ စစ်ဆေးမှု၊ သိုလှောင်မှုနှင့် စနစ်ကိရိယာများ</string>
+
+    <!-- RAM Monitor -->
+    <string name="ram_title">RAM စောင့်ကြည့်စနစ်</string>
+    <string name="ram_total">စုစုပေါင်း RAM</string>
+    <string name="ram_used">သုံးစွဲနေ RAM</string>
+    <string name="ram_available">လွတ်နေ RAM</string>
+    <string name="ram_status_healthy">ကောင်းမွန်</string>
+    <string name="ram_status_moderate">အသင့်အတင့်</string>
+    <string name="ram_status_low">RAM နည်းနေ</string>
+    <string name="ram_android_note">Android စနစ်သည် RAM ကို အလိုအလျောက် စီမံခန့်ခွဲပါသည်။ Security သည် အတုအယောင် RAM ရှင်းလင်းမှု မပြုလုပ်ဘဲ အက်ပ်အချက်အလက်ကိုသာ စီမံခွင့်ပေးပါသည်။</string>
+    <string name="ram_recent_processes">မြင်နိုင်သော လုပ်ငန်းစဉ်များ</string>
+
+    <!-- Battery Assistant -->
+    <string name="battery_title">ဘက်ထရီ လက်ထောက်</string>
+    <string name="battery_level">အားအဆင့်</string>
+    <string name="battery_status">အခြေအနေ</string>
+    <string name="battery_source">အားသွင်းရင်းမြစ်</string>
+    <string name="battery_temp">အပူချိန်</string>
+    <string name="battery_voltage">ဗို့အား</string>
+    <string name="battery_health">ကျန်းမာရေး</string>
+    <string name="battery_tech">နည်းပညာ</string>
+    <string name="battery_capacity">အားပမာဏ</string>
+    <string name="battery_temp_warning">ဘက်ထရီ အပူချိန်သည် %1$.1f°C ထက် ကျော်လွန်နေပါသည်။ အားသွင်းကြိုးဖြုတ်၍ အနားပေးပါ။</string>
+    <string name="battery_open_settings">စနစ် ဘက်ထရီဆက်တင်</string>
+    <string name="battery_honest_note">အချက်အလက်များကို Android BatteryManager မှ တိုက်ရိုက်ရယူပါသည်။ ဟာ့ဒ်ဝဲ အားသွင်းစနစ်ကို ပြုပြင်ခြင်း မပြုပါ။</string>
+
+    <!-- Phone Cooler -->
+    <string name="cooler_title">အပူချိန် စောင့်ကြည့်စက်</string>
+    <string name="cooler_battery_temp">ဘက်ထရီ အပူချိန်</string>
+    <string name="cooler_thermal_status">OS အပူအခြေအနေ</string>
+    <string name="cooler_cpu_temp">အပူချိန် အာရုံခံ</string>
+    <string name="cooler_recommendations">အကြံပြုချက်များ</string>
+    <string name="cooler_tip_games">ဂိမ်းနှင့် လေးလံသော အက်ပ်များကို ကိုယ်တိုင်ပိတ်ပါ</string>
+    <string name="cooler_tip_brightness">မျက်နှာပြင် အလင်းအမှောင် လျှော့ချပါ</string>
+    <string name="cooler_tip_charger">အပူချိန်မြင့်နေပါက အားသွင်းကြိုး ဖြုတ်ထားပါ</string>
+    <string name="cooler_tip_cool">ဖုန်းကို အေးမြညီညာသော နေရာတွင် ခေတ္တအနားပေးပါ</string>
+    <string name="cooler_honest_note">ဆော့ဖ်ဝဲဖြင့် ဟာ့ဒ်ဝဲကို တိုက်ရိုက် အေးအောင် မလုပ်နိုင်ပါ။ ဤကိရိယာသည် အပူချိန်ကို စောင့်ကြည့်ပြီး လျှော့ချရန် ဆက်တင်လမ်းညွှန်များ ပေးပါသည်။</string>
+    <string name="cooler_open_display">မျက်နှာပြင် ဆက်တင်</string>
+
+    <!-- Network Tools -->
+    <string name="network_title">ကွန်ရက် ကိရိယာများ</string>
+    <string name="network_status">ချိတ်ဆက်မှု</string>
+    <string name="network_type">ကွန်ရက်အမျိုးအစား</string>
+    <string name="network_wifi_info">Wi-Fi အချက်အလက်</string>
+    <string name="network_ip_info">IP နှင့် DNS လိပ်စာများ</string>
+    <string name="network_data_usage">ရက် ၃၀ ဒေတာသုံးစွဲမှု</string>
+    <string name="network_wifi_settings">Wi-Fi ဆက်တင်</string>
+    <string name="network_mobile_settings">မိုဘိုင်းကွန်ရက်</string>
+    <string name="network_all_settings">ကွန်ရက် ဆက်တင်</string>
+    <string name="network_offline_note">ကွန်ရက်စစ်ဆေးမှုအားလုံးသည် စက်တွင်း၌သာ လုပ်ဆောင်ပြီး ပြင်ပသို့ မပို့ပါ။</string>
+
+    <!-- Device Info -->
+    <string name="device_title">စက်ပစ္စည်း အချက်အလက်</string>
+    <string name="device_section_hardware">ဟာ့ဒ်ဝဲနှင့် စနစ်</string>
+    <string name="device_section_cpu_mem">ပရိုဆက်ဆာနှင့် မမ်မိုရီ</string>
+    <string name="device_section_display">မျက်နှာပြင်</string>
+    <string name="device_section_features">ပံ့ပိုးသော စွမ်းဆောင်ရည်များ</string>
+    <string name="device_privacy_note">IMEI နှင့် စက်နံပါတ်ကဲ့သို့ ကိုယ်ရေးလုံခြုံမှု အမှတ်အသားများကို ဖတ်ရှုစုဆောင်းခြင်း မပြုပါ။</string>
+
+    <!-- Scan History -->
+    <string name="history_title">စစ်ဆေးမှု မှတ်တမ်း</string>
+    <string name="history_clear_all">အားလုံးဖျက်</string>
+    <string name="history_empty">စစ်ဆေးမှု မှတ်တမ်း မရှိသေးပါ။</string>
+    <string name="history_local_note">မှတ်တမ်းအားလုံးကို Room SQLite တွင် စက်တွင်း၌သာ သိမ်းဆည်းပါသည်။</string>
+
+    <!-- Settings & Permissions & About -->
+    <string name="settings_title">ဆက်တင်များ</string>
+    <string name="settings_appearance">အသွင်အပြင်နှင့် ဘာသာစကား</string>
+    <string name="settings_theme">အရောင်အပြင်အဆင်</string>
+    <string name="settings_theme_dark">အမဲရောင်</string>
+    <string name="settings_theme_light">အလင်းရောင်</string>
+    <string name="settings_theme_system">စနစ်အတိုင်း</string>
+    <string name="settings_language">ဘာသာစကား</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_my">မြန်မာ (Unicode)</string>
+    <string name="settings_scan_prefs">စကင် ဆက်တင်များ</string>
+    <string name="settings_large_threshold">ဖိုင်ကြီး သတ်မှတ်ချက်</string>
+    <string name="settings_include_thumbnails">Thumbnail များ ထည့်စစ်ရန်</string>
+    <string name="settings_include_empty">ဗလာဖိုဒါများ ထည့်စစ်ရန်</string>
+    <string name="settings_include_apks">APK ဖိုင်များ ထည့်စစ်ရန်</string>
+    <string name="settings_scheduled_scan">အချိန်ဇယား စကင်</string>
+    <string name="settings_freq_manual">ကိုယ်တိုင်သာ</string>
+    <string name="settings_freq_daily">နေ့စဉ်</string>
+    <string name="settings_freq_weekly">အပတ်စဉ်</string>
+    <string name="settings_notifications">အသိပေးချက်များ</string>
+    <string name="settings_notify_master">အသိပေးချက် ဖွင့်ရန်</string>
+    <string name="settings_notify_storage">သိုလှောင်မှုနည်း သတိပေးချက်</string>
+    <string name="settings_notify_scan">စကင်ပြီးစီး အသိပေးချက်</string>
+    <string name="settings_notify_temp">ဘက်ထရီအပူ သတိပေးချက်</string>
+    <string name="settings_temp_threshold">သတိပေး အပူချိန် (°C)</string>
+    <string name="settings_privacy_section">ကိုယ်ရေးလုံခြုံမှုနှင့် ဒေတာ</string>
+    <string name="settings_usage_opt_in">အက်ပ်အသုံးပြုမှု စောင့်ကြည့်စနစ် ဖွင့်ရန်</string>
+    <string name="settings_permissions_manage">ခွင့်ပြုချက် စီမံခန့်ခွဲမှု</string>
+    <string name="settings_scan_history">စစ်ဆေးမှု မှတ်တမ်း</string>
+    <string name="settings_about">Security အကြောင်း</string>
+
+    <string name="permissions_title">ခွင့်ပြုချက် စီမံခန့်ခွဲမှု</string>
+    <string name="permissions_subtitle">Security သည် လိုအပ်သည့်အချိန်မှသာ ခွင့်ပြုချက်တောင်းခံပြီး အော့ဖ်လိုင်း အလုပ်လုပ်ပါသည်။</string>
+    <string name="permissions_media_title">ဓာတ်ပုံ၊ ဗီဒီယိုနှင့် အသံ</string>
+    <string name="permissions_media_desc">ဓာတ်ပုံ/ဗီဒီယို သန့်ရှင်းရေးနှင့် တူညီဖိုင်ရှာဖွေမှုအတွက် လိုအပ်ပါသည်။</string>
+    <string name="permissions_saf_title">ခွင့်ပြုဖိုဒါများ (SAF)</string>
+    <string name="permissions_saf_desc">Downloads၊ WhatsApp မီဒီယာ စသည့် ဖိုဒါများကို ရွေးချယ်ခွင့်ပြုနိုင်ပါသည်။</string>
+    <string name="permissions_usage_title">အသုံးပြုမှု ဝင်ရောက်ခွင့်</string>
+    <string name="permissions_usage_desc">အက်ပ်အရွယ်အစား၊ အသုံးပြုမှုနှင့် ဒေတာသုံးစွဲမှုအတွက် ရွေးချယ်ခွင့်ပြုနိုင်ပါသည်။</string>
+    <string name="permissions_notif_title">အသိပေးချက်များ</string>
+    <string name="permissions_notif_desc">သိုလှောင်မှုနှင့် အပူချိန် သတိပေးချက်များအတွက် အသုံးပြုပါသည်။</string>
+    <string name="permissions_granted">ခွင့်ပြုပြီး</string>
+    <string name="permissions_not_granted">မခွင့်ပြုရသေး</string>
+    <string name="permissions_folders_count">ဖိုဒါ %1$d ခု ခွင့်ပြုထားသည်</string>
+
+    <string name="about_title">Security အကြောင်း</string>
+    <string name="about_privacy_commitment">ကိုယ်ရေးလုံခြုံမှု ဦးစားပေးစနစ်\n• အင်တာနက်မလိုဘဲ ၁၀၀% အော့ဖ်လိုင်း အလုပ်လုပ်သည်\n• ကြော်ငြာနှင့် ခြေရာခံမှု လုံးဝမပါဝင်ပါ\n• ကိုယ်ပိုင်မီဒီယာများကို အလိုအလျောက် မဖျက်ပါ\n• IMEI နှင့် စက်နံပါတ်များကို လုံးဝမဖတ်ပါ</string>
+
+    <!-- Generic States -->
+    <string name="state_loading">စစ်ဆေးနေပါသည်…</string>
+    <string name="state_empty">ဖိုင် မတွေ့ရှိပါ</string>
+    <string name="state_unavailable">ဤ Android ဗားရှင်း သို့မဟုတ် စက်တွင် မရရှိနိုင်ပါ</string>
+    <string name="label_size">အရွယ်အစား</string>
+    <string name="label_modified">ပြင်ဆင်ရက်</string>
+    <string name="label_location">တည်နေရာ</string>
+    <string name="label_items_count">%1$d ခု</string>
+    <string name="label_selected_summary">%1$d ခု ရွေးထား • %2$s</string>
+
+    <!-- HyperOS UI Overhaul Strings -->
+    <string name="home_popular_features">လူကြိုက်များသော ကိရိယာများ</string>
+    <string name="ram_alert_pressure">RAM သုံးစွဲမှု မြင့်နေ</string>
+    <string name="cleaner_clean_up_amount">ရှင်းလင်းမည် %1$s</string>
+    <string name="cleaner_finished">သန့်ရှင်းရေး ပြီးစီးပါပြီ</string>
+    <string name="cleaner_post_hub_title">ဆက်လက်လုပ်ဆောင်ရန်</string>
+    <string name="cleaner_post_whatsapp">မက်ဆေ့ဂျ် သန့်ရှင်းရေး</string>
+    <string name="cleaner_post_whatsapp_desc">WhatsApp၊ Telegram နှင့် Messenger ဖိုဒါများ စစ်ဆေးရန်</string>
+    <string name="cleaner_post_uninstall">အက်ပ်များ ဖယ်ရှားရန်</string>
+    <string name="cleaner_post_uninstall_desc">မသုံးသော သို့မဟုတ် ကြီးမားသော အက်ပ်များ စစ်ဆေးရန်</string>
+    <string name="cleaner_post_security">လုံခြုံရေး စစ်ဆေး</string>
+    <string name="cleaner_post_security_desc">အက်ပ် ခွင့်ပြုချက်များ စစ်ဆေးရန်</string>
+    <string name="cleaner_scan_again">ထပ်မံစစ်ဆေး</string>
+    <string name="cleaner_col_apps">အက်ပ်</string>
+    <string name="cleaner_col_big_files">ဖိုင်ကြီး</string>
+    <string name="cleaner_col_app_data">Cache</string>
+    <string name="cleaner_col_packages">APK</string>
+
+    <string name="security_confirm_title">လုံခြုံရေးနှင့် ခွင့်ပြုချက် စစ်ဆေးမလား?</string>
+    <string name="security_confirm_desc">ထည့်သွင်းထားသော အက်ပ်များနှင့် ခွင့်ပြုချက်များကို စက်တွင်း၌သာ စစ်ဆေးပါမည်။</string>
+    <string name="security_scan_btn">စစ်ဆေးမည်</string>
+    <string name="security_row_permissions">ခွင့်ပြုချက်များ</string>
+    <string name="security_row_packages">ထည့်သွင်းအက်ပ်များ</string>
+    <string name="security_row_privacy">ကိုယ်ရေးလုံခြုံမှု</string>
+    <string name="security_clean_now">သန့်ရှင်းမည်</string>
+    <string name="security_manage_apps">ဆက်လက်စီမံ</string>
+    <string name="security_scanning_pkg">စစ်ဆေးနေ… %1$s</string>
+    <string name="security_run_checkup">ပြန်လည်စစ်ဆေး</string>
+
+    <string name="ram_boost_header">မြန်နှုန်းမြှင့်တင်</string>
+    <string name="ram_open_selected">အက်ပ်အချက်အလက် ဖွင့်ရန်</string>
+    <string name="ram_manage_apps">အက်ပ် စီမံရန်</string>
+    <string name="ram_chart_title">RAM အသုံးပြုမှု မှတ်တမ်း</string>
+
+    <string name="battery_header">ဘက်ထရီ</string>
+    <string name="battery_curve_title">ဘက်ထရီ အသုံးပြုမှု မျဉ်းကွေး</string>
+    <string name="battery_checkup_good">ဘက်ထရီ အခြေအနေ ကောင်းမွန်နေပါသည်</string>
+
+    <string name="deep_clean_header">အတွင်းကျကျ ရှင်းလင်း</string>
+    <string name="deep_clean_packages">APK ထည့်သွင်းဖိုင်များ ဖျက်ရန်</string>
+    <string name="deep_clean_videos">ဗီဒီယိုများ ဖျက်ရန်</string>
+    <string name="deep_clean_apps">အက်ပ်များ ဖယ်ရှားရန်</string>
+    <string name="deep_clean_data">အက်ပ်ဒေတာ ရှင်းလင်းရန်</string>
+    <string name="deep_clean_big_files">ဖိုင်ကြီးများ ဖျက်ရန်</string>
+    <string name="deep_clean_photos">ဓာတ်ပုံများ ဖျက်ရန်</string>
+
+    <string name="settings_group_general">အထွေထွေ</string>
+    <string name="settings_group_general_desc">အရောင်အပြင်အဆင်နှင့် ဘာသာစကား</string>
+    <string name="settings_group_features">စနစ်ဆက်တင်များ</string>
+    <string name="settings_group_features_desc">စကင်၊ အသိပေးချက်နှင့် အက်ပ်အသုံးပြုမှု</string>
+    <string name="settings_group_privacy">ကိုယ်ရေးလုံခြုံမှု</string>
+    <string name="settings_permissions_desc">မီဒီယာ၊ ဖိုဒါ၊ အသုံးပြုမှုနှင့် အသိပေးချက်</string>
+    <string name="settings_about_desc">ဗားရှင်းနှင့် အက်ပ်အချက်အလက်</string>
+</resources>

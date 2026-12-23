@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="novanex_splash_bg">#45AE81</color>
+    <color name="novanex_icon_bg">#0C0F16</color>
+    <color name="novanex_accent">#26C266</color>
+</resources>

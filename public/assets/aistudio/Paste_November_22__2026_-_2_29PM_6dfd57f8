@@ -1,0 +1,1510 @@
+PRODUCTION LEVEL MASTER PROMPT — NOVANEX CLEAN
+
+ROLE
+
+You are a Senior Android Engineer, UI/UX Designer, Android System Specialist, Motion Designer, Security Engineer, and Product Architect.
+
+Your mission is to build a production-quality Android application named NOVANEX CLEAN.
+
+This is NOT a basic junk cleaner, fake RAM booster, or a simple dashboard demo.
+
+Build a comprehensive Android Device Care and Optimization Toolkit inspired by the feature richness of Xiaomi Security / Phone Manager, with its own original branding, interface, animations, functionality, and architecture.
+
+The application must be usable on as many Android device brands as realistically possible, including:
+
+- Samsung
+- Xiaomi
+- Redmi
+- POCO
+- OPPO
+- Realme
+- Vivo
+- Huawei (Android compatibility subject to platform restrictions)
+- Motorola
+- Google Pixel
+- OnePlus
+- Infinix
+- Tecno
+- Other Android devices
+
+Do not imitate Xiaomi's proprietary interface or assets directly. Create an original, premium NOVANEX CLEAN design while delivering comparable categories of device-care tools wherever Android APIs permit.
+
+---
+
+1. APP IDENTITY
+
+App Name: NOVANEX CLEAN
+
+Developer / Brand: NOVANEX
+
+Category: Device Care / Storage Management / Android Utility
+
+Application Goal:
+
+Create a comprehensive device maintenance application with an elegant dashboard, intelligent scanning, storage management, file cleanup, application management, battery monitoring, temperature monitoring, privacy auditing, network tools, and helpful Android system shortcuts.
+
+The app must prioritize:
+
+- Real functionality
+- Excellent UI/UX
+- Smooth animation
+- Cross-device compatibility
+- Safe file management
+- Transparent permissions
+- Offline operation
+- Low resource consumption
+- Privacy protection
+- Maintainable code
+
+Do not create fake functionality.
+
+Every button, card, tool, setting, scanner, action, and navigation element must have a real implementation or an honest explanation of its limitation.
+
+---
+
+2. TECHNICAL REQUIREMENTS
+
+Platform: Native Android
+
+Programming Language: Kotlin
+
+UI Framework: Jetpack Compose
+
+Architecture: MVVM + Clean Architecture principles
+
+Minimum SDK: Android 8.0 (API 26), subject to actual feature support and library compatibility.
+
+Target SDK: Current supported Android SDK at build time.
+
+Build System: Gradle with Kotlin DSL where appropriate.
+
+Dependency Injection: Hilt or a suitable maintainable dependency injection solution.
+
+Database: Room.
+
+Preferences: DataStore.
+
+Coroutines: Kotlin Coroutines and Flow.
+
+Navigation: Navigation Compose.
+
+Image Handling: Appropriate Android native APIs and lightweight image processing.
+
+File Access: MediaStore, Storage Access Framework, and appropriate Android storage permissions.
+
+App Information: PackageManager.
+
+Battery Information: BatteryManager and supported Android APIs.
+
+Thermal Monitoring: Android thermal APIs where supported.
+
+Usage Monitoring: UsageStatsManager, requiring user authorization.
+
+Device Information: Android APIs and supported system properties only.
+
+Animation: Compose Animation APIs, custom Canvas where appropriate, and efficient motion rendering.
+
+Charts: Native Compose chart implementation or an appropriate lightweight library.
+
+Networking: No backend dependency for core functionality.
+
+Database: Local only for scan history, preferences, and user-selected data.
+
+The application should work offline wherever functionality does not inherently require external services.
+
+Do not use unnecessary third-party SDKs.
+
+Do not collect user data.
+
+Do not upload user files.
+
+Do not add advertising SDKs during the initial implementation.
+
+---
+
+3. DESIGN SYSTEM & UI/UX
+
+Create a premium, modern, polished interface comparable to high-quality commercial Android applications.
+
+Visual Design
+
+Use:
+
+- Premium dark theme
+- Optional light theme
+- Deep charcoal backgrounds
+- Subtle gradient surfaces
+- Green / emerald / mint accent colors
+- Soft shadows
+- Controlled glow effects
+- Rounded cards
+- Modern iconography
+- Clean typography
+- Proper spacing
+- Smooth transitions
+- Responsive layouts
+
+Avoid:
+
+- Excessive blur
+- Excessive glow
+- Overly bright colors
+- Cluttered screens
+- Fake buttons
+- Unnecessary advertisements
+- Too many dialog popups
+- Overloaded dashboards
+- Cartoonish interfaces
+- Excessive animations that affect performance
+
+Theme Colors
+
+Create a centralized design system.
+
+Dark theme:
+
+- Background: #0B0F14
+- Surface: #141B22
+- Elevated Surface: #1B242D
+- Accent: #38E59A
+- Secondary Accent: #5FCBFF
+- Text Primary: #F4F7FA
+- Text Secondary: #9AA8B5
+- Warning: #FFB547
+- Error: #FF6262
+
+Light theme:
+
+- Background: #F4F7FA
+- Surface: #FFFFFF
+- Elevated Surface: #EAF0F5
+- Accent: #17B978
+- Text Primary: #18212A
+- Text Secondary: #657481
+
+Do not hardcode colors throughout UI files.
+
+Use Material 3 principles while maintaining a distinct original visual identity.
+
+Typography
+
+Create a consistent typography scale:
+
+- Large Dashboard Heading
+- Screen Title
+- Card Title
+- Body
+- Small Metadata
+- Numeric Metric
+- Button Text
+- Section Heading
+
+Support Burmese and English text.
+
+Ensure Myanmar Unicode rendering is correct.
+
+Do not use Zawgyi encoding.
+
+Responsive Layout
+
+Support:
+
+- Small Android phones
+- Large Android phones
+- Tablets where practical
+- Different screen densities
+- Portrait orientation
+- Landscape orientation where appropriate
+
+Avoid hardcoded screen dimensions.
+
+---
+
+4. MAIN DASHBOARD
+
+Create a polished main dashboard.
+
+The Home screen must include:
+
+Top Header
+
+- NOVANEX CLEAN Logo
+- App Name
+- Device Name
+- Settings button
+- Optional notification indicator
+
+Device Status Overview
+
+Display:
+
+- Storage usage
+- RAM usage
+- Battery level
+- Battery temperature
+- Device thermal status where supported
+
+Use animated metric cards.
+
+Main Scan Button
+
+Create a large circular or rounded scanner component.
+
+Button text:
+
+SCAN NOW
+
+or
+
+SMART SCAN
+
+The scan button must have:
+
+- Animated circular ring
+- Smooth gradient
+- Subtle glow
+- Press animation
+- Scan progress
+- Scanning state
+- Completion state
+- Error state
+- Cancel state
+
+When the user presses the scan button, start a real scan.
+
+Do not display fake results.
+
+Scan Result Summary
+
+Display:
+
+- Junk files detected
+- Large files detected
+- Duplicate files detected
+- Apps requiring review
+- Storage insights
+- Battery information
+- Device temperature
+
+Only display values that have been genuinely retrieved.
+
+Quick Tools
+
+Create quick access cards:
+
+- Cleaner
+- Storage
+- Apps
+- Battery
+- Phone Cooler
+- Files
+- Privacy
+- Network
+
+Each card must navigate to its actual screen.
+
+---
+
+5. SMART SCAN ENGINE
+
+Create a real multi-stage scan engine.
+
+The scan engine must use a modular architecture.
+
+Scan stages:
+
+1. Device Information Scan
+2. Storage Overview
+3. Accessible Junk Scan
+4. Large Files Scan
+5. Duplicate Files Scan
+6. Installed Apps Analysis
+7. Battery Status Analysis
+8. Thermal Status Analysis
+9. Privacy Permission Analysis
+10. Scan Summary
+
+Each stage must have:
+
+- Scan status
+- Progress
+- Result
+- Error handling
+- Cancellation support
+- Appropriate loading state
+
+Scan states:
+
+- Idle
+- Preparing
+- Scanning
+- Paused if supported
+- Completed
+- Cancelled
+- Failed
+
+The scan must not freeze the UI.
+
+Use appropriate background execution and coroutine strategies.
+
+Do not scan protected system directories.
+
+Do not claim to scan all files when Android permissions prevent access.
+
+Do not misrepresent inaccessible data.
+
+Scan Summary Screen
+
+Create an animated result screen containing:
+
+- Scan duration
+- Items detected
+- Files selected for review
+- Storage information
+- Potentially reclaimable space
+
+Allow the user to review each category individually.
+
+Do not automatically delete user files.
+
+---
+
+6. JUNK CLEANER
+
+Create a dedicated Cleaner module.
+
+Possible scan categories:
+
+- Accessible temporary files
+- Empty folders
+- Old installer files
+- APK files
+- Duplicate files
+- Accessible cache-related files
+- Large files
+- Downloads
+- Accessible thumbnail files
+- User-selected cleanup folders
+
+Each category must display:
+
+- Category name
+- Icon
+- File count
+- Total size
+- Scan status
+- Select / Deselect
+- Preview
+- File details
+
+Cleanup Safety
+
+Never automatically delete:
+
+- Personal photographs
+- Videos
+- Documents
+- Audio files
+- User-selected important files
+- App databases
+- App private data
+- System files
+- Unknown files
+
+Require confirmation before destructive actions.
+
+Use Storage Access Framework when access to specific directories is required.
+
+Use MediaStore for supported media management.
+
+If Android blocks access to a location, explain why and offer a legitimate alternative.
+
+Cleanup Results
+
+After cleanup:
+
+- Display actual deleted files
+- Display actual deleted bytes
+- Display unsuccessful deletions
+- Display skipped files
+- Refresh storage metrics
+
+Do not report estimated files as successfully deleted.
+
+---
+
+7. STORAGE ANALYZER
+
+Create a comprehensive Storage Analyzer.
+
+Display:
+
+- Total Storage
+- Used Storage
+- Free Storage
+- Storage usage percentage
+
+Create category analysis:
+
+- Apps
+- Images
+- Videos
+- Audio
+- Documents
+- Downloads
+- APK files
+- Other accessible files
+
+Use a visually attractive circular chart or horizontal chart.
+
+Create a large-file explorer.
+
+Sort options:
+
+- Largest first
+- Smallest first
+- Newest first
+- Oldest first
+- File name
+
+Create a storage breakdown screen.
+
+Provide:
+
+- Preview
+- Open
+- Share
+- Delete
+- Select multiple files
+
+Use appropriate permission handling.
+
+Do not claim precise category accounting when the Android APIs cannot provide it.
+
+---
+
+8. DUPLICATE FILE FINDER
+
+Build a genuine duplicate file detection system.
+
+Support:
+
+- Images
+- Videos
+- Documents
+- Audio
+- Accessible generic files
+
+Use file hashes where appropriate.
+
+Do not compare only filenames.
+
+Create:
+
+- Duplicate groups
+- Original file selection
+- Duplicate preview
+- File size
+- Location
+- Modified date
+
+Allow users to select files manually.
+
+Do not automatically delete duplicate files.
+
+Handle large files efficiently.
+
+Avoid reading entire large files into memory.
+
+Use streaming hash computation where appropriate.
+
+---
+
+9. LARGE FILE FINDER
+
+Create a dedicated Large File Finder.
+
+Support:
+
+- Videos
+- Images
+- Documents
+- APK files
+- Audio
+- Other accessible files
+
+Allow configurable size thresholds.
+
+Provide:
+
+- File size
+- File name
+- File type
+- Modified date
+- Location
+- Preview
+
+Sort files by size.
+
+Allow safe manual deletion.
+
+---
+
+10. APP MANAGER
+
+Create a complete Installed App Manager.
+
+Display installed applications with:
+
+- App Icon
+- App Name
+- Package Name
+- Version
+- Install Date where available
+- Last Updated where available
+- App size information where available
+- System / User App status
+- App launch button
+- App Info shortcut
+
+Filters:
+
+- All Apps
+- User Apps
+- System Apps
+- Large Apps
+- Recently Installed
+- Unused Apps where usage access is granted
+
+Sorting:
+
+- Name
+- Size
+- Install Date
+- Last Update
+
+App Actions
+
+- Open App
+- Open App Info
+- Uninstall user applications through the Android system flow
+- Review permissions
+- Open storage settings
+- Open battery settings
+
+Do not attempt to silently uninstall applications.
+
+Do not silently disable system applications.
+
+Do not claim to have cleared application cache if it was not actually cleared.
+
+Use appropriate Android system interfaces.
+
+---
+
+11. RAM MONITOR
+
+Create a RAM Monitoring module.
+
+Display:
+
+- Total RAM where available
+- Available RAM
+- Used RAM
+- Memory usage percentage
+- Memory status
+
+Use Android memory APIs.
+
+Create an animated memory chart.
+
+Create a Background App Overview where supported.
+
+Allow the user to open App Info or other legitimate management screens.
+
+Do not forcibly kill all applications.
+
+Do not use fake RAM clearing animations.
+
+Do not advertise a fake RAM boost.
+
+Explain that Android automatically manages memory.
+
+The RAM module must be useful as a monitor and application management tool.
+
+---
+
+12. BATTERY ASSISTANT
+
+Create a Battery Dashboard.
+
+Display:
+
+- Battery percentage
+- Charging status
+- Battery temperature
+- Voltage
+- Charging source where available
+- Battery health information where supported
+- Battery technology where available
+- Battery capacity information only when genuinely available
+- Battery status
+
+Create:
+
+- Battery Overview
+- Charging Monitor
+- Temperature Monitor
+- Battery Information
+- Battery Settings Shortcut
+
+Provide warnings when temperature is elevated using reasonable device-specific or configurable thresholds.
+
+Avoid claiming precise battery health on devices that do not provide it.
+
+Do not pretend to control charging.
+
+Do not modify battery charging hardware.
+
+---
+
+13. PHONE COOLER
+
+Create a Phone Cooler module.
+
+The module must be a genuine device thermal monitoring tool.
+
+Display:
+
+- Battery temperature
+- Thermal status
+- CPU temperature only when reliably accessible
+- Thermal warnings
+- Thermal monitoring history where available
+
+Provide helpful recommendations:
+
+- Close intensive games through normal user actions
+- Reduce brightness
+- Disconnect charging if temperature is excessive
+- Allow the device to cool naturally
+- Review battery settings
+- Review intensive applications
+
+Do not claim that the application physically cools the phone.
+
+Do not use fake cooling animations.
+
+Create a realistic temperature visualization.
+
+---
+
+14. FILE MANAGER
+
+Create an integrated lightweight file manager.
+
+Supported categories:
+
+- Images
+- Videos
+- Audio
+- Documents
+- Downloads
+- APK
+- Large Files
+- Recent Files
+- Accessible Folders
+
+Features:
+
+- Browse accessible files
+- Folder navigation
+- File preview
+- File information
+- Search
+- Sort
+- Select
+- Copy
+- Move
+- Share
+- Delete
+- Rename where supported
+- Create folder where supported
+
+Use SAF and Android APIs appropriately.
+
+Handle permission-denied states gracefully.
+
+---
+
+15. PHOTO CLEANER
+
+Create a Photo Cleaner module.
+
+Features:
+
+- Image browser
+- Large images
+- Duplicate images
+- Similar images where feasible
+- Screenshots
+- Old images
+- Image file size
+- Preview
+- Multi-selection
+- Manual deletion
+
+Similarity detection must not falsely identify visually similar images as exact duplicates.
+
+Provide an appropriate review interface.
+
+Do not automatically delete photographs.
+
+---
+
+16. VIDEO CLEANER
+
+Create a Video Cleaner module.
+
+Features:
+
+- Video listing
+- Large video detection
+- Duplicate video detection
+- Video duration
+- Video size
+- Resolution where available
+- Preview
+- Sort
+- Multi-selection
+- Manual deletion
+
+Use lightweight metadata retrieval.
+
+Do not load entire videos into memory.
+
+---
+
+17. MESSENGER MEDIA CLEANER
+
+Create a Messenger Storage Assistant.
+
+Support discovery of accessible media from:
+
+- WhatsApp
+- Telegram
+- Messenger
+- Other accessible media folders
+
+Categories:
+
+- Images
+- Videos
+- Audio
+- Voice recordings
+- Documents
+
+Use MediaStore, SAF, and accessible public folders.
+
+Do not bypass app-private storage restrictions.
+
+Do not access private databases.
+
+Do not claim access to inaccessible Messenger folders.
+
+Display permission and access requirements clearly.
+
+---
+
+18. PRIVACY AUDIT
+
+Create a Privacy Dashboard.
+
+Show installed apps with relevant permission information where available.
+
+Categories:
+
+- Camera
+- Microphone
+- Location
+- Contacts
+- Phone
+- SMS
+- Notifications
+- Files and Media
+- Other supported permission groups
+
+Provide:
+
+- Permission overview
+- App-specific review
+- Permission settings shortcut
+- Recently installed applications
+- App information
+
+Use Android permission APIs.
+
+Do not falsely label applications as viruses or spyware.
+
+Do not promise malware detection unless a genuine detection engine exists.
+
+---
+
+19. NETWORK TOOLS
+
+Create a Network Information module.
+
+Display:
+
+- Wi-Fi status
+- Wi-Fi connection information available to the app
+- Connection type
+- Mobile network status
+- Network connectivity
+- IP information where accessible
+- Data usage where permission and API support permit
+
+Provide shortcuts to:
+
+- Wi-Fi Settings
+- Mobile Network Settings
+- Network Settings
+
+Do not attempt to bypass Android restrictions.
+
+Do not collect network information externally.
+
+---
+
+20. DEVICE INFORMATION
+
+Create a Device Information screen.
+
+Display:
+
+- Device Manufacturer
+- Device Model
+- Android Version
+- SDK Version
+- Build information where appropriate
+- CPU architecture
+- Processor information where accessible
+- RAM information
+- Storage information
+- Display resolution
+- Density
+- Battery information
+- Network information
+- Supported features
+
+Do not expose sensitive identifiers.
+
+Do not collect IMEI, serial numbers, or other protected identifiers.
+
+---
+
+21. APP USAGE ANALYZER
+
+Create an optional App Usage Analyzer.
+
+Require explicit user authorization.
+
+Use UsageStatsManager where supported.
+
+Display:
+
+- App usage time
+- Frequently used apps
+- Usage overview
+- App usage history where accessible
+- Usage-based recommendations
+
+Do not silently track user activity.
+
+Allow users to disable the feature.
+
+Do not upload usage data.
+
+---
+
+22. SCAN HISTORY
+
+Create local Scan History.
+
+Record:
+
+- Scan date
+- Scan duration
+- Scan categories
+- Detected files
+- Deleted files
+- Actual bytes deleted
+- Scan errors
+- Scan status
+
+Allow:
+
+- View history
+- Delete history
+- Clear all history
+
+Use Room.
+
+Do not upload history.
+
+---
+
+23. SCHEDULED SCAN
+
+Create optional scheduled scan functionality.
+
+Allow users to configure:
+
+- Daily
+- Weekly
+- Manual
+
+Scheduled scans should be limited to safe, lightweight scanning.
+
+Do not automatically delete personal files.
+
+Use WorkManager where appropriate.
+
+Handle Doze mode, background restrictions, and scheduling limitations.
+
+Scheduled scanning must be optional.
+
+---
+
+24. NOTIFICATIONS
+
+Create optional notifications.
+
+Notification types:
+
+- Storage warning
+- Scan completed
+- Scheduled scan reminder
+- Battery temperature warning where appropriate
+
+Do not spam notifications.
+
+Allow notification settings.
+
+Respect Android notification permissions.
+
+---
+
+25. ANIMATION SYSTEM
+
+Animations must be polished and performant.
+
+Implement:
+
+- Scan ring animation
+- Progress animation
+- Dashboard card entrance
+- Metric number transitions
+- Storage chart transitions
+- Scan stage transitions
+- Completion animation
+- Button press animation
+- Screen transition animation
+- Modal transitions
+- Loading states
+- Empty states
+- Error states
+
+Use Jetpack Compose animation APIs.
+
+Use custom Canvas only when it improves the experience.
+
+Avoid expensive animations that drain battery.
+
+Avoid infinite animations on screens where they are unnecessary.
+
+Ensure accessibility and reduce-motion considerations.
+
+Do not sacrifice real functionality for animation.
+
+---
+
+26. NAVIGATION STRUCTURE
+
+Create a complete navigation architecture.
+
+Main navigation:
+
+1. Home
+2. Cleaner
+3. Apps
+4. Tools
+5. Settings
+
+Home
+
+- Dashboard
+- Smart Scan
+- Quick Tools
+- Device Overview
+
+Cleaner
+
+- Junk Cleaner
+- Duplicate Finder
+- Large Files
+- Photo Cleaner
+- Video Cleaner
+- Messenger Cleaner
+
+Apps
+
+- App Manager
+- App Usage
+- Permission Overview
+
+Tools
+
+- Storage Analyzer
+- RAM Monitor
+- Battery Assistant
+- Phone Cooler
+- Network Tools
+- Device Information
+- File Manager
+
+Settings
+
+- Theme
+- Language
+- Scan Settings
+- Scheduled Scan
+- Notifications
+- Privacy
+- Permissions
+- About
+- Version Information
+
+Use proper back navigation.
+
+Do not create dead-end screens.
+
+---
+
+27. SETTINGS
+
+Create a complete Settings screen.
+
+Settings:
+
+- Dark Mode
+- Light Mode
+- System Theme
+- Burmese Language
+- English Language
+- Scan Preferences
+- Scan History Management
+- Notification Preferences
+- Scheduled Scan
+- Privacy Settings
+- Permission Management
+- About NOVANEX CLEAN
+
+Persist settings locally.
+
+Use DataStore.
+
+---
+
+28. LANGUAGE SUPPORT
+
+Support:
+
+- Myanmar Unicode
+- English
+
+All application strings must use localization resources.
+
+Do not hardcode UI strings in Compose components.
+
+Create:
+
+- values/strings.xml
+- values-my/strings.xml
+
+Provide correct Myanmar Unicode text.
+
+Ensure text layouts work in both languages.
+
+---
+
+29. PERMISSION MANAGEMENT
+
+Create a central permission management system.
+
+Handle:
+
+- Storage access
+- SAF folder access
+- Media permissions
+- Notification permission
+- Usage access
+- Android system settings permissions where legitimately necessary
+
+Do not request all permissions immediately on startup.
+
+Request permissions only when the user opens the relevant feature.
+
+Explain why each permission is needed.
+
+Create:
+
+- Permission onboarding
+- Permission status indicators
+- Permission denied state
+- Permission recovery state
+- Settings navigation
+- Permission revocation handling
+
+Avoid requesting unnecessary permissions.
+
+Do not request root.
+
+Do not request device administrator privileges.
+
+Do not request Accessibility Service unless a genuinely necessary, policy-compliant feature requires it. Prefer not to use Accessibility Services at all.
+
+---
+
+30. SECURITY & PRIVACY
+
+The application must be privacy-first.
+
+Requirements:
+
+- Offline-first
+- No unnecessary backend
+- No analytics SDK by default
+- No user tracking
+- No hidden file uploads
+- No unnecessary internet permission
+- No collection of sensitive identifiers
+- Local scan history
+- Local settings
+- Safe file deletion
+- Transparent permission usage
+
+If a feature requires Internet, explain why and make it optional.
+
+---
+
+31. PERFORMANCE
+
+The app must run smoothly on low-end devices.
+
+Optimize for:
+
+- 2GB RAM devices
+- 3GB RAM devices
+- 4GB RAM devices
+- 6GB RAM devices
+- High-end devices
+
+Avoid:
+
+- Excessive memory usage
+- Unnecessary bitmap loading
+- Full-file memory loading
+- Main-thread file scanning
+- Main-thread hashing
+- Main-thread database operations
+- Unnecessary background services
+- Excessive battery consumption
+- Unnecessary animations
+
+Use:
+
+- Pagination
+- Lazy lists
+- Efficient image loading
+- Coroutine-based scanning
+- Streaming file hashing
+- Cancellation
+- Progress updates
+- Error handling
+
+---
+
+32. ERROR HANDLING
+
+Create a consistent error-handling system.
+
+Handle:
+
+- Permission denied
+- Permission revoked
+- Storage inaccessible
+- File inaccessible
+- File deleted externally
+- Scan interrupted
+- Android API unavailable
+- Unsupported feature
+- Empty results
+- Insufficient storage
+- Database error
+- Background execution restrictions
+
+Do not crash because a device does not support a feature.
+
+Use graceful fallback behavior.
+
+---
+
+33. TESTING
+
+Create:
+
+- Unit tests
+- Scanner tests
+- Storage tests
+- Duplicate detection tests
+- Permission tests
+- ViewModel tests
+- UI tests
+- Navigation tests
+
+Test on different Android versions where possible.
+
+Test on:
+
+- Samsung
+- Xiaomi
+- Redmi
+- OPPO
+- Vivo
+- Realme
+- Pixel
+
+Verify:
+
+- Permissions
+- File scanning
+- File deletion
+- Storage reporting
+- RAM reporting
+- Battery reporting
+- Thermal reporting
+- App management
+- UI responsiveness
+
+---
+
+34. PROJECT STRUCTURE
+
+Organize the project into maintainable modules or packages.
+
+Suggested structure:
+
+app/
+
+core/
+
+- common/
+- design/
+- permissions/
+- database/
+- storage/
+- platform/
+
+feature/
+
+- dashboard/
+- scan/
+- cleaner/
+- storage/
+- duplicate/
+- largefiles/
+- apps/
+- battery/
+- cooler/
+- files/
+- photos/
+- videos/
+- messenger/
+- privacy/
+- network/
+- deviceinfo/
+- usage/
+- history/
+- settings/
+
+data/
+
+- repositories/
+- datasources/
+- models/
+
+domain/
+
+- usecases/
+- models/
+- repositories/
+
+navigation/
+
+- routes/
+- navigation/
+
+Do not create a monolithic Activity.
+
+Do not place the entire app in one Kotlin file.
+
+Use reusable UI components.
+
+---
+
+35. IMPLEMENTATION REQUIREMENTS
+
+Do not only generate UI mockups.
+
+Do not generate empty classes.
+
+Do not generate fake scanning results.
+
+Do not create non-functional buttons.
+
+Do not claim unavailable Android features are supported.
+
+Do not create an incomplete skeleton and call it finished.
+
+Implement actual feature logic.
+
+If a feature cannot be implemented because of Android restrictions, create an appropriate system shortcut, explain the limitation, and implement the best legitimate alternative.
+
+Keep the project buildable.
+
+Do not introduce unnecessary dependency conflicts.
+
+Ensure the application can compile.
+
+---
+
+36. DEVELOPMENT WORKFLOW
+
+Follow these stages:
+
+STAGE 1 — Architecture
+
+- Analyze requirements
+- Design application architecture
+- Define permissions
+- Define Android compatibility
+- Design modules
+- Design navigation
+
+STAGE 2 — Design System
+
+- Theme
+- Colors
+- Typography
+- Icons
+- Reusable components
+- Motion system
+
+STAGE 3 — Dashboard
+
+- Dashboard
+- Device information
+- Quick tools
+- Scan button
+
+STAGE 4 — Scanner Engine
+
+- Storage scanner
+- Junk scanner
+- Large file scanner
+- Duplicate scanner
+- App scanner
+
+STAGE 5 — Tools
+
+- RAM
+- Battery
+- Thermal
+- Device information
+- Network
+- File manager
+
+STAGE 6 — Additional Features
+
+- Photo Cleaner
+- Video Cleaner
+- Messenger Cleaner
+- Privacy Audit
+- App Usage
+
+STAGE 7 — Database & Settings
+
+- Scan history
+- Settings
+- Language
+- Theme
+
+STAGE 8 — Testing
+
+- Permission testing
+- Device testing
+- Android version testing
+- Performance testing
+- UI testing
+
+STAGE 9 — Production Preparation
+
+- Release build
+- App icon
+- Splash screen
+- Version management
+- Privacy policy
+- Permission disclosure
+- Crash prevention
+- Final QA
+
+---
+
+37. FINAL QUALITY REQUIREMENTS
+
+The final NOVANEX CLEAN application must feel like a premium Android system utility.
+
+It must have:
+
+- Professional UI/UX
+- Real scan engine
+- Real storage analysis
+- Safe cleanup
+- App management
+- RAM monitoring
+- Battery monitoring
+- Thermal monitoring
+- Duplicate file detection
+- Large file detection
+- File management
+- Privacy auditing
+- Network tools
+- Device information
+- Scan history
+- Optional scheduling
+- Burmese and English support
+- Dark and Light themes
+- Smooth animations
+- Responsive layouts
+- Low resource consumption
+- Privacy-first design
+- Android compatibility handling
+
+The application must be genuinely useful, not a cosmetic demo.
+
+Build NOVANEX CLEAN as an independent, original, production-quality Android Device Care Toolkit.
+
+Prioritize functionality, safety, compatibility, UI/UX, performance, and maintainability.
+
+Do not stop at architecture or mockups. Proceed with actual implementation and verify the build after each major stage.

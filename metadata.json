@@ -1,0 +1,6 @@
+{
+  "name": "Security",
+  "description": "Comprehensive Android Device Care and Optimization Toolkit with real storage analysis, smart scanning, duplicate finder, app manager, battery & thermal monitor, privacy audit, and network tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Security</string>
+    <string name="brand_name">Security</string>
+    <string name="app_tagline">Device Care &amp; Optimization Toolkit</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_cleaner">Cleaner</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_preview">Preview</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_add_folder">Add Folder (SAF)</string>
+    <string name="action_pick_media">Pick Media</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_device_status">Device Status</string>
+    <string name="dashboard_storage">Storage</string>
+    <string name="dashboard_ram">RAM</string>
+    <string name="dashboard_battery">Battery</string>
+    <string name="dashboard_thermal">Thermal</string>
+    <string name="dashboard_scan_now">SMART SCAN</string>
+    <string name="dashboard_scanning">SCANNING…</string>
+    <string name="dashboard_scan_done">SCAN COMPLETE</string>
+    <string name="dashboard_scan_cancelled">CANCELLED</string>
+    <string name="dashboard_scan_error">SCAN ISSUE</string>
+    <string name="dashboard_tap_to_scan">Tap to run a real 10-stage device analysis</string>
+    <string name="dashboard_last_scan">Last Scan Summary</string>
+    <string name="dashboard_no_scan_yet">No scan run yet. Run Smart Scan to inspect accessible storage, junk, large files, duplicates, apps, battery, and privacy.</string>
+    <string name="dashboard_junk_detected">Junk Detected</string>
+    <string name="dashboard_large_files">Large Files</string>
+    <string name="dashboard_duplicates">Duplicates</string>
+    <string name="dashboard_apps_review">Apps Analyzed</string>
+    <string name="dashboard_quick_tools">Quick Tools</string>
+    <string name="dashboard_view_full_report">View Full Report</string>
+    <string name="dashboard_scan_history">History</string>
+    <string name="home_status_good">Everything looks good!</string>
+    <string name="home_status_attention">Optimisation recommended</string>
+    <string name="home_status_scan_done">Device optimised</string>
+    <string name="home_optimise">Optimise</string>
+    <string name="home_stop">Stop</string>
+    <string name="home_cleaner_desc">%1$s of storage space</string>
+    <string name="home_security_scan">Security scan</string>
+    <string name="home_security_desc">Scan apps &amp; permissions</string>
+    <string name="home_battery_desc_loading">Checking battery…</string>
+    <string name="home_boost_speed">Boost speed</string>
+    <string name="home_boost_desc">%1$s available</string>
+    <string name="home_manage_apps">Manage apps</string>
+    <string name="home_manage_apps_desc">%1$d apps installed</string>
+    <string name="home_manage_apps_desc_loading">Inspect installed apps</string>
+    <string name="home_deep_clean">Deep clean</string>
+    <string name="home_deep_clean_desc">%1$s / %2$s occupied</string>
+    <string name="home_common_features">Common features</string>
+    <string name="storage_occupied_label">Occupied storage</string>
+    <string name="storage_available_label">%1$s available</string>
+    <string name="storage_occupied_dot">Occupied</string>
+    <string name="storage_freeable_dot">Available</string>
+    <string name="ram_orb_unit_label">Available RAM</string>
+    <string name="privacy_orb_subtitle">Apps audited</string>
+    <string name="cleaner_orb_subtitle">Reclaimable</string>
+
+    <!-- Quick Tools Labels -->
+    <string name="tool_cleaner">Cleaner</string>
+    <string name="tool_storage">Storage</string>
+    <string name="tool_apps">Apps</string>
+    <string name="tool_battery">Battery</string>
+    <string name="tool_cooler">Phone Cooler</string>
+    <string name="tool_files">Files</string>
+    <string name="tool_privacy">Privacy</string>
+    <string name="tool_network">Network</string>
+    <string name="tool_duplicates">Duplicates</string>
+    <string name="tool_large_files">Large Files</string>
+    <string name="tool_photos">Photo Cleaner</string>
+    <string name="tool_videos">Video Cleaner</string>
+    <string name="tool_messenger">Messenger Media</string>
+    <string name="tool_ram">RAM Monitor</string>
+    <string name="tool_device_info">Device Info</string>
+    <string name="tool_app_usage">App Usage</string>
+
+    <!-- Smart Scan -->
+    <string name="scan_title">Smart Scan</string>
+    <string name="scan_preparing">Preparing scan engine…</string>
+    <string name="scan_pause">Pause</string>
+    <string name="scan_resume">Resume</string>
+    <string name="scan_summary_title">Scan Summary</string>
+    <string name="scan_duration">Duration</string>
+    <string name="scan_items_detected">Items Detected</string>
+    <string name="scan_reclaimable">Potentially Reclaimable</string>
+    <string name="scan_review_categories">Review Categories Individually</string>
+    <string name="scan_safety_note">Security never automatically deletes personal photos, videos, documents, or app data. Review each category manually.</string>
+    <string name="scan_run_again">Run Scan Again</string>
+    <string name="stage_device_info">1. Device Information Scan</string>
+    <string name="stage_storage_overview">2. Storage Overview</string>
+    <string name="stage_junk_scan">3. Accessible Junk Scan</string>
+    <string name="stage_large_files">4. Large Files Scan</string>
+    <string name="stage_duplicates">5. Duplicate Files Scan</string>
+    <string name="stage_apps">6. Installed Apps Analysis</string>
+    <string name="stage_battery">7. Battery Status Analysis</string>
+    <string name="stage_thermal">8. Thermal Status Analysis</string>
+    <string name="stage_privacy">9. Privacy Permission Analysis</string>
+    <string name="stage_summary">10. Scan Summary</string>
+    <string name="stage_pending">Pending</string>
+    <string name="stage_running">Scanning</string>
+    <string name="stage_completed">Completed</string>
+    <string name="stage_skipped">Limited</string>
+    <string name="stage_failed">Failed</string>
+
+    <!-- Cleaner Hub & Junk Cleaner -->
+    <string name="cleaner_hub_title">Cleanup Suite</string>
+    <string name="cleaner_hub_subtitle">Inspect accessible storage safely with full user control</string>
+    <string name="cleaner_junk_title">Junk Cleaner</string>
+    <string name="cleaner_junk_desc">Accessible temp files, app cache, empty folders, APKs &amp; thumbnails</string>
+    <string name="cleaner_dup_desc">Streaming SHA-256 hash matching across accessible files</string>
+    <string name="cleaner_large_desc">Find heavy videos, installers, archives, and media</string>
+    <string name="cleaner_photo_desc">Screenshots, large photos, exact &amp; visually similar shots</string>
+    <string name="cleaner_video_desc">High-bitrate videos, duplicates, duration &amp; resolution</string>
+    <string name="cleaner_messenger_desc">WhatsApp, Telegram &amp; Messenger accessible folders</string>
+    <string name="cleaner_cat_app_cache">Accessible App Cache &amp; Temp</string>
+    <string name="cleaner_cat_temp_files">Temporary &amp; Log Files</string>
+    <string name="cleaner_cat_empty_folders">Empty Folders</string>
+    <string name="cleaner_cat_apk_files">APK &amp; Old Installers</string>
+    <string name="cleaner_cat_thumbnails">Accessible Thumbnail Files</string>
+    <string name="cleaner_cat_downloads">Downloads Review</string>
+    <string name="cleaner_cat_saf_folders">User-Selected Folders</string>
+    <string name="cleaner_clean_selected">Clean Selected (%1$d)</string>
+    <string name="cleaner_confirm_title">Confirm Cleanup</string>
+    <string name="cleaner_confirm_body">You are about to permanently remove %1$d selected item(s) totaling %2$s. Personal media and app databases are never removed automatically.</string>
+    <string name="cleaner_result_title">Cleanup Report</string>
+    <string name="cleaner_result_deleted">Deleted Files: %1$d</string>
+    <string name="cleaner_result_bytes">Space Reclaimed: %1$s</string>
+    <string name="cleaner_result_failed">Unsuccessful: %1$d</string>
+    <string name="cleaner_result_skipped">Skipped: %1$d</string>
+    <string name="cleaner_android_limitation">Android Scoped Storage prevents apps from deleting other apps\' private cache directly. Use System Storage Settings or grant SAF folder access for shared folders.</string>
+
+    <!-- Storage Analyzer -->
+    <string name="storage_title">Storage Analyzer</string>
+    <string name="storage_total">Total</string>
+    <string name="storage_used">Used</string>
+    <string name="storage_free">Free</string>
+    <string name="storage_breakdown">Storage Breakdown</string>
+    <string name="storage_cat_apps">Apps</string>
+    <string name="storage_cat_images">Images</string>
+    <string name="storage_cat_videos">Videos</string>
+    <string name="storage_cat_audio">Audio</string>
+    <string name="storage_cat_docs">Documents</string>
+    <string name="storage_cat_downloads">Downloads</string>
+    <string name="storage_cat_apk">APK Files</string>
+    <string name="storage_cat_other">System &amp; Other</string>
+    <string name="storage_honest_note">Category sizes reflect accessible MediaStore/SAF items and UsageStats app totals when granted. Protected OS/private app storage appears under System &amp; Other.</string>
+    <string name="sort_largest">Largest First</string>
+    <string name="sort_smallest">Smallest First</string>
+    <string name="sort_newest">Newest First</string>
+    <string name="sort_oldest">Oldest First</string>
+    <string name="sort_name">File Name</string>
+
+    <!-- Duplicate Finder -->
+    <string name="dup_title">Duplicate File Finder</string>
+    <string name="dup_subtitle">Exact byte-size + streaming SHA-256 verification</string>
+    <string name="dup_groups_found">%1$d Duplicate Group(s)</string>
+    <string name="dup_select_duplicates">Select Duplicates (Keep Original)</string>
+    <string name="dup_original_badge">Original</string>
+    <string name="dup_duplicate_badge">Duplicate</string>
+    <string name="dup_empty">No exact duplicates found in accessible storage.</string>
+
+    <!-- Large File Finder -->
+    <string name="large_title">Large File Finder</string>
+    <string name="large_threshold">Min Size: %1$d MB</string>
+    <string name="large_empty">No accessible files exceed %1$d MB.</string>
+
+    <!-- Photo & Video & Messenger Cleaners -->
+    <string name="photo_title">Photo Cleaner</string>
+    <string name="photo_tab_all">All</string>
+    <string name="photo_tab_large">Large</string>
+    <string name="photo_tab_duplicates">Exact Duplicates</string>
+    <string name="photo_tab_similar">Visually Similar</string>
+    <string name="photo_tab_screenshots">Screenshots</string>
+    <string name="photo_tab_old">Old (6m+)</string>
+    <string name="photo_similar_note">Visually similar photos are grouped using lightweight 8×8 perceptual hashing and are kept separate from exact SHA-256 duplicates.</string>
+
+    <string name="video_title">Video Cleaner</string>
+    <string name="video_tab_all">All Videos</string>
+    <string name="video_tab_large">Large Videos</string>
+    <string name="video_tab_duplicates">Duplicate Videos</string>
+
+    <string name="messenger_title">Messenger Media Cleaner</string>
+    <string name="messenger_limitation">Grant Media Access or add a folder to inspect messenger media.</string>
+    <string name="messenger_empty_hint">Add a folder (SAF) or grant Media Access to inspect media.</string>
+    <string name="messenger_tab_images">Images</string>
+    <string name="messenger_tab_videos">Videos</string>
+    <string name="messenger_tab_audio">Audio</string>
+    <string name="messenger_tab_voice">Voice Notes</string>
+    <string name="messenger_tab_docs">Documents</string>
+
+    <!-- File Manager -->
+    <string name="files_title">File Manager</string>
+    <string name="files_search_hint">Search accessible files…</string>
+    <string name="files_categories">Categories</string>
+    <string name="files_folders">Authorized Folders</string>
+    <string name="files_recent">Recent</string>
+    <string name="files_create_folder">New Folder</string>
+    <string name="files_rename">Rename</string>
+    <string name="files_copy">Copy to Folder</string>
+    <string name="files_move">Move to Folder</string>
+    <string name="files_folder_name_hint">Folder name</string>
+    <string name="files_no_saf_folders">No SAF folders linked yet. Tap Add Folder to browse, create folders, rename, copy, or move files inside any accessible directory.</string>
+
+    <!-- Apps & Usage & Privacy -->
+    <string name="apps_hub_title">Applications</string>
+    <string name="apps_manager_title">App Manager</string>
+    <string name="apps_manager_desc">Inspect, launch, or uninstall installed apps</string>
+    <string name="apps_filter_all">All</string>
+    <string name="apps_filter_user">User</string>
+    <string name="apps_filter_system">System</string>
+    <string name="apps_filter_large">Large</string>
+    <string name="apps_filter_recent">Recent</string>
+    <string name="apps_filter_unused">Unused</string>
+    <string name="apps_sort_name">Name</string>
+    <string name="apps_sort_size">Size</string>
+    <string name="apps_sort_install">Install Date</string>
+    <string name="apps_sort_update">Last Update</string>
+    <string name="apps_action_launch">Launch</string>
+    <string name="apps_action_info">App Info</string>
+    <string name="apps_action_uninstall">Uninstall</string>
+    <string name="apps_action_storage">Storage</string>
+    <string name="apps_action_battery">Battery</string>
+    <string name="apps_action_permissions">Permissions</string>
+    <string name="apps_system_badge">System</string>
+    <string name="apps_user_badge">User</string>
+    <string name="apps_size_note">Exact app + cache breakdown requires Usage Access; otherwise APK size is shown.</string>
+
+    <string name="usage_title">App Usage Analyzer</string>
+    <string name="usage_disabled_msg">App Usage tracking is optional and turned off in Privacy Settings. Enable it and grant Usage Access to view screen-time insights locally.</string>
+    <string name="usage_permission_needed">Usage Access is required by Android to read UsageStatsManager totals. Data stays 100% on-device.</string>
+    <string name="usage_total_screen_time">7-Day Total Usage</string>
+    <string name="usage_top_apps">Frequently Used Apps</string>
+    <string name="usage_unused_apps">Rarely Used Apps</string>
+
+    <string name="privacy_title">Privacy Audit</string>
+    <string name="privacy_subtitle">Transparent review of declared &amp; granted Android permissions</string>
+    <string name="privacy_honest_note">This audit inspects Android PackageManager permission states. It does not claim antivirus malware scanning or falsely label legitimate apps.</string>
+    <string name="perm_camera">Camera</string>
+    <string name="perm_microphone">Microphone</string>
+    <string name="perm_location">Location</string>
+    <string name="perm_contacts">Contacts</string>
+    <string name="perm_phone">Phone</string>
+    <string name="perm_sms">SMS</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_media">Files &amp; Media</string>
+
+    <!-- Tools Hub -->
+    <string name="tools_hub_title">Device Toolkit</string>
+    <string name="tools_hub_subtitle">Real-time hardware diagnostics, storage &amp; system utilities</string>
+
+    <!-- RAM Monitor -->
+    <string name="ram_title">RAM Monitor</string>
+    <string name="ram_total">Total RAM</string>
+    <string name="ram_used">Used RAM</string>
+    <string name="ram_available">Available RAM</string>
+    <string name="ram_status_healthy">Healthy</string>
+    <string name="ram_status_moderate">Moderate Load</string>
+    <string name="ram_status_low">Low Memory State</string>
+    <string name="ram_android_note">Android OS manages memory automatically and keeps cached apps ready for fast launch. Security does not perform fake RAM boosts or force-kill apps; instead, review heavy apps in App Info below.</string>
+    <string name="ram_recent_processes">Observable Processes / Recent Apps</string>
+
+    <!-- Battery Assistant -->
+    <string name="battery_title">Battery Assistant</string>
+    <string name="battery_level">Level</string>
+    <string name="battery_status">Status</string>
+    <string name="battery_source">Power Source</string>
+    <string name="battery_temp">Temperature</string>
+    <string name="battery_voltage">Voltage</string>
+    <string name="battery_health">Health</string>
+    <string name="battery_tech">Technology</string>
+    <string name="battery_capacity">Charge Counter</string>
+    <string name="battery_temp_warning">Battery temperature exceeds your %1$.1f°C threshold. Consider disconnecting fast charging and closing intensive workloads.</string>
+    <string name="battery_open_settings">System Battery Settings</string>
+    <string name="battery_honest_note">Battery metrics come directly from Android BatteryManager. Security monitors status without modifying charging hardware.</string>
+
+    <!-- Phone Cooler -->
+    <string name="cooler_title">Thermal Monitor</string>
+    <string name="cooler_battery_temp">Battery Temp</string>
+    <string name="cooler_thermal_status">OS Thermal Status</string>
+    <string name="cooler_cpu_temp">Thermal Sensor</string>
+    <string name="cooler_recommendations">Recommended Actions</string>
+    <string name="cooler_tip_games">Close intensive games or 3D apps manually</string>
+    <string name="cooler_tip_brightness">Lower screen brightness in Display Settings</string>
+    <string name="cooler_tip_charger">Disconnect charger if temperature stays elevated</string>
+    <string name="cooler_tip_cool">Allow the device to rest on a cool, flat surface</string>
+    <string name="cooler_honest_note">Software cannot physically cool hardware. This tool monitors real battery and Android PowerManager thermal signals and provides direct shortcuts to reduce heat load.</string>
+    <string name="cooler_open_display">Display Settings</string>
+
+    <!-- Network Tools -->
+    <string name="network_title">Network Tools</string>
+    <string name="network_status">Connectivity</string>
+    <string name="network_type">Transport Type</string>
+    <string name="network_wifi_info">Wi-Fi Details</string>
+    <string name="network_ip_info">IP &amp; DNS Addresses</string>
+    <string name="network_data_usage">30-Day Data Usage</string>
+    <string name="network_wifi_settings">Wi-Fi Settings</string>
+    <string name="network_mobile_settings">Mobile Network</string>
+    <string name="network_all_settings">Network Settings</string>
+    <string name="network_offline_note">All network diagnostics run locally with zero external data transmission.</string>
+
+    <!-- Device Info -->
+    <string name="device_title">Device Information</string>
+    <string name="device_section_hardware">Hardware &amp; Build</string>
+    <string name="device_section_cpu_mem">Processor &amp; Memory</string>
+    <string name="device_section_display">Display</string>
+    <string name="device_section_features">Supported Capabilities</string>
+    <string name="device_privacy_note">Protected identifiers such as IMEI and hardware serial numbers are never read or collected.</string>
+
+    <!-- Scan History -->
+    <string name="history_title">Scan History</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_empty">No local scan history recorded yet.</string>
+    <string name="history_local_note">All scan records are stored locally in Room SQLite and never uploaded.</string>
+
+    <!-- Settings & Permissions & About -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance &amp; Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_my">မြန်မာ (Burmese)</string>
+    <string name="settings_scan_prefs">Scan Preferences</string>
+    <string name="settings_large_threshold">Large File Threshold</string>
+    <string name="settings_include_thumbnails">Include Thumbnail Caches</string>
+    <string name="settings_include_empty">Include Empty Folders</string>
+    <string name="settings_include_apks">Include APK Installers</string>
+    <string name="settings_scheduled_scan">Scheduled Scan</string>
+    <string name="settings_freq_manual">Manual Only</string>
+    <string name="settings_freq_daily">Daily (Lightweight)</string>
+    <string name="settings_freq_weekly">Weekly (Lightweight)</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notify_master">Enable Notifications</string>
+    <string name="settings_notify_storage">Low Storage Alerts</string>
+    <string name="settings_notify_scan">Scan Completed Alerts</string>
+    <string name="settings_notify_temp">Battery Temperature Alerts</string>
+    <string name="settings_temp_threshold">Alert Temperature (°C)</string>
+    <string name="settings_privacy_section">Privacy &amp; Data</string>
+    <string name="settings_usage_opt_in">Enable App Usage Analyzer</string>
+    <string name="settings_permissions_manage">Permission Manager</string>
+    <string name="settings_scan_history">Local Scan History</string>
+    <string name="settings_about">About Security</string>
+
+    <string name="permissions_title">Permission Management</string>
+    <string name="permissions_subtitle">Security requests permissions only when needed and works offline.</string>
+    <string name="permissions_media_title">Photos, Videos &amp; Audio</string>
+    <string name="permissions_media_desc">Allows Photo Cleaner, Video Cleaner, Duplicate Finder, and Storage Breakdown to analyze accessible media.</string>
+    <string name="permissions_saf_title">Authorized Folders (SAF)</string>
+    <string name="permissions_saf_desc">Grant access to specific folders like Downloads, WhatsApp Media, or Documents without broad permissions.</string>
+    <string name="permissions_usage_title">Usage Access</string>
+    <string name="permissions_usage_desc">Optional special access for App Size breakdown, App Usage Analyzer, and Network Data Usage totals.</string>
+    <string name="permissions_notif_title">Notifications</string>
+    <string name="permissions_notif_desc">Optional alerts for low storage, thermal warnings, and scheduled scan completions.</string>
+    <string name="permissions_granted">Granted</string>
+    <string name="permissions_not_granted">Not Granted</string>
+    <string name="permissions_folders_count">%1$d folder(s) authorized</string>
+
+    <string name="about_title">About Security</string>
+    <string name="about_privacy_commitment">Privacy-First Architecture\n• 100% Offline operation with zero analytics or tracking\n• No ads, no background telemetry uploads\n• Never deletes personal photos, videos, or documents automatically\n• Never reads IMEI, serial numbers, or private app databases</string>
+
+    <!-- Generic States -->
+    <string name="state_loading">Analyzing accessible data…</string>
+    <string name="state_empty">No items found</string>
+    <string name="state_unavailable">Unavailable on this Android version or device</string>
+    <string name="label_size">Size</string>
+    <string name="label_modified">Modified</string>
+    <string name="label_location">Location</string>
+    <string name="label_items_count">%1$d items</string>
+    <string name="label_selected_summary">%1$d selected • %2$s</string>
+
+    <!-- HyperOS UI Overhaul Strings -->
+    <string name="home_popular_features">Popular features</string>
+    <string name="ram_alert_pressure">High RAM load</string>
+    <string name="cleaner_clean_up_amount">Clean up %1$s</string>
+    <string name="cleaner_finished">Finished cleaning</string>
+    <string name="cleaner_post_hub_title">Recommended next</string>
+    <string name="cleaner_post_whatsapp">Messenger cleaner</string>
+    <string name="cleaner_post_whatsapp_desc">Inspect WhatsApp, Telegram &amp; Messenger folders</string>
+    <string name="cleaner_post_uninstall">Uninstall apps</string>
+    <string name="cleaner_post_uninstall_desc">Review large or unused installed apps</string>
+    <string name="cleaner_post_security">Security scan</string>
+    <string name="cleaner_post_security_desc">Audit declared app permissions</string>
+    <string name="cleaner_scan_again">Scan again</string>
+    <string name="cleaner_col_apps">Apps</string>
+    <string name="cleaner_col_big_files">Big files</string>
+    <string name="cleaner_col_app_data">Cache</string>
+    <string name="cleaner_col_packages">Packages</string>
+
+    <string name="security_confirm_title">Run security &amp; permission scan?</string>
+    <string name="security_confirm_desc">Inspect installed packages, declared sensitive permissions, and privacy settings locally on-device.</string>
+    <string name="security_scan_btn">Scan</string>
+    <string name="security_row_permissions">Permissions</string>
+    <string name="security_row_packages">Installed packages</string>
+    <string name="security_row_privacy">Privacy &amp; security</string>
+    <string name="security_clean_now">Clean now</string>
+    <string name="security_manage_apps">Proceed</string>
+    <string name="security_scanning_pkg">Scanning… %1$s</string>
+    <string name="security_run_checkup">Run checkup</string>
+
+    <string name="ram_boost_header">Boost speed</string>
+    <string name="ram_open_selected">Open App Info</string>
+    <string name="ram_manage_apps">Manage apps</string>
+    <string name="ram_chart_title">Live Memory Activity</string>
+
+    <string name="battery_header">Battery</string>
+    <string name="battery_curve_title">Session Power Trace</string>
+    <string name="battery_checkup_good">Power usage looks balanced</string>
+
+    <string name="deep_clean_header">Deep clean</string>
+    <string name="deep_clean_packages">Delete installation packages</string>
+    <string name="deep_clean_videos">Delete videos</string>
+    <string name="deep_clean_apps">Uninstall apps</string>
+    <string name="deep_clean_data">Clear app data</string>
+    <string name="deep_clean_big_files">Delete big files</string>
+    <string name="deep_clean_photos">Delete photos</string>
+
+    <string name="settings_group_general">General</string>
+    <string name="settings_group_general_desc">Theme and language</string>
+    <string name="settings_group_features">Feature settings</string>
+    <string name="settings_group_features_desc">Scan preferences, notifications &amp; usage tracking</string>
+    <string name="settings_group_privacy">Privacy &amp; diagnostics</string>
+    <string name="settings_permissions_desc">Media, folders, usage access &amp; notifications</string>
+    <string name="settings_about_desc">Version &amp; app information</string>
+</resources>
