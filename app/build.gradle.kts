@@ -13,12 +13,19 @@ android {
   namespace = "com.example"
   compileSdk { version = release(36) { minorApiLevel = 1 } }
 
+  val ciVersionCode = providers.gradleProperty("VERSION_CODE").orNull?.trim()?.toIntOrNull()
+    ?: System.getenv("VERSION_CODE")?.trim()?.toIntOrNull()
+    ?: 1
+  val ciVersionName = providers.gradleProperty("VERSION_NAME").orNull?.trim()?.takeIf { it.isNotEmpty() }
+    ?: System.getenv("VERSION_NAME")?.trim()?.takeIf { it.isNotEmpty() }
+    ?: "1.0.0"
+
   defaultConfig {
     applicationId = "com.novanex.security"
     minSdk = 24
     targetSdk = 36
-    versionCode = 1
-    versionName = "1.0"
+    versionCode = ciVersionCode
+    versionName = ciVersionName
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
@@ -30,7 +37,7 @@ android {
       val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
       storeFile = file(keystorePath)
       storePassword = System.getenv("STORE_PASSWORD")
-      keyAlias = "upload"
+      keyAlias = System.getenv("KEY_ALIAS")?.takeIf { it.isNotBlank() } ?: "upload"
       keyPassword = System.getenv("KEY_PASSWORD")
     }
     create("debugConfig") {
@@ -56,6 +63,25 @@ android {
       signingConfig = signingConfigs.getByName("debugConfig")
     }
   }
+
+  // Generate 3 release APK variants (universal, arm64-v8a, armeabi-v7a) without product flavors
+  // or changing default output locations. Disabled automatically for debug/emulator builds unless
+  // -PENABLE_ABI_SPLITS=true is explicitly passed.
+  val isReleaseBuildRequested = gradle.startParameter.taskNames.any {
+    it.contains("Release", ignoreCase = true)
+  }
+  val enableAbiSplits = providers.gradleProperty("ENABLE_ABI_SPLITS").orNull?.toBooleanStrictOrNull()
+    ?: isReleaseBuildRequested
+
+  splits {
+    abi {
+      isEnable = enableAbiSplits
+      reset()
+      include("arm64-v8a", "armeabi-v7a")
+      isUniversalApk = true
+    }
+  }
+
   compileOptions {
     sourceCompatibility = JavaVersion.VERSION_11
     targetCompatibility = JavaVersion.VERSION_11

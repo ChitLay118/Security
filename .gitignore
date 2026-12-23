@@ -16,3 +16,18 @@
 local.properties
 .env
 debug.keystore
+
+# Release signing keystores and local secret files (never commit)
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+my-upload-key.jks
+key_passwords*.txt
+
+# Local release staging and generated reports
+/dist/
+SHA1SUMS.txt
+SHA256SUMS.txt
+SIGNING_FINGERPRINTS.txt
